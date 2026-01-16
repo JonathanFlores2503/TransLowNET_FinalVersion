@@ -1,0 +1,5 @@
+/.vscode
+/yolo11n.pt
+/yolo11x.pt
+/yoloInference.py
+/yolov8n.pt
